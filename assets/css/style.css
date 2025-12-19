@@ -1,0 +1,76 @@
+body
+{
+    background-color: rgb(12, 12, 12);
+    color: whitesmoke;
+}
+
+.title{
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px 10px 0px 0px;
+    background-color: #1b1b1b;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    font-size: 20px;
+}
+
+#board {
+    display: grid;
+    gap: 2px;
+    margin: 10px;
+
+}
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #535353;
+    border-radius: 4px;
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    cursor: pointer;
+    place-items: center;
+    
+    background-color: #424242;
+
+    color: #ffffff;
+}
+
+.back{
+    font-family: Arial, Helvetica, sans-serif;
+
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-tile{
+    background-color: #252525;
+    width: max-content;
+    height: max-content;
+    margin: 20px;
+
+    border-radius: 10px;
+}
+
+.reset{
+    background-color: #424242;
+    width: 105px;
+    height: 32px;
+    margin: 10px;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+
+.revealed {
+    background-color: #1b1b1b;
+    color: whitesmoke;
+}
+.mineCell {
+    background-color: #ff3333;
+}
+.mine{
+    width: 80%;
+    height: 80%;
+}
